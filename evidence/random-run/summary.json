@@ -1,0 +1,43 @@
+{
+  "seed": 30,
+  "event_count": 26,
+  "counts": {
+    "LOCAL": 10,
+    "SEND": 7,
+    "RECEIVE": 7,
+    "RECV_SKIPPED": 2,
+    "CONFLICT": 7
+  },
+  "conflicts": 7,
+  "final_clocks": {
+    "0": {
+      "lamport": 9,
+      "vector": [
+        8,
+        3,
+        5
+      ]
+    },
+    "1": {
+      "lamport": 8,
+      "vector": [
+        5,
+        8,
+        0
+      ]
+    },
+    "2": {
+      "lamport": 8,
+      "vector": [
+        6,
+        3,
+        8
+      ]
+    }
+  },
+  "workers_alive": [
+    false,
+    false,
+    false
+  ]
+}
